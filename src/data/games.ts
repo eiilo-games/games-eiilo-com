@@ -79,6 +79,7 @@ export const gameGroups: GameGroup[] = [
           "Draw a tenant request, swipe to accept or refuse, and watch the consequences compound.",
         website: "https://tiny-landlord.com/",
         googlePlay: play("tinylandlord"),
+        appStore: apple("tiny-landlord", 6840363268),
       },
       {
         name: "Tiny Landlord: Idle",
@@ -87,6 +88,7 @@ export const gameGroups: GameGroup[] = [
           "Every tenant runs a racket and every racket is a floor. Take a cut, then hire the cast to run it for you.",
         website: "https://tiny-landlord.com/idle/",
         googlePlay: play("tinylandlord.idle"),
+        appStore: apple("tiny-landlord-idle", 6840363431),
       },
       {
         name: "Tiny Landlord: Tycoon",
@@ -95,6 +97,7 @@ export const gameGroups: GameGroup[] = [
           "A real-time property sim on a hand-drawn city map. Start with one building and end up owning the city.",
         website: "https://tiny-landlord.com/tycoon/",
         googlePlay: play("tinylandlord.tycoon"),
+        appStore: apple("tiny-landlord-tycoon", 6840363368),
       },
     ],
   },
@@ -113,9 +116,10 @@ export const gameGroups: GameGroup[] = [
         name: "Cute Shooter",
         icon: cuteShooter,
         summary:
-          "Pilot a tiny UFO through +, −, ×2 and ÷2 gates to grow your number, and pop waves of very cute shapes.",
+          "Pilot a tiny UFO through +, −, ×2 and ÷2 gates to grow your number, and pop waves of very cute shapes. On the App Store it is called Cute Shooter: Math Gates.",
         website: "https://cute-shooter.com/",
         googlePlay: play("cuteshooter"),
+        appStore: apple("cute-shooter-math-gates", 6840367864),
       },
       {
         name: "Dancy Fingers",
