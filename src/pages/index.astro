@@ -8,12 +8,21 @@ import { games, gameGroups, stores } from "../data/games";
 // What drifts behind the logo. The games named here are large and sharp;
 // the others are small and blurred, further back. Mood Dude is not a block:
 // the dude himself stands there, hopping and changing mood.
+//
+// As on eiilo.com, a game at the front is a link to its own website, which
+// opens in a new tab, and its name appears under it when the pointer is
+// over it. The ones at the back are decoration.
 const mainGames = ["Mood Dude", "Tiny Landlord", "Bounce Court"];
-const cubeIcons = games.map((game) => ({
-  icon: game.icon,
-  main: mainGames.includes(game.name),
-  kind: game.name === "Mood Dude" ? ("dude" as const) : ("cube" as const),
-}));
+const cubeIcons = games.map((game) => {
+  const main = mainGames.includes(game.name);
+  return {
+    name: game.name,
+    icon: game.icon,
+    main,
+    kind: game.name === "Mood Dude" ? ("dude" as const) : ("cube" as const),
+    url: main ? game.website : undefined,
+  };
+});
 
 // The stores' marks on the store buttons, drawn in a 24 by 24 box (from
 // Simple Icons, CC0): the Apple logo, and the Google Play triangle as its

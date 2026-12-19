@@ -34,6 +34,10 @@ The games drift behind the logo. The ones named in `mainGames`, at the top of
 blocks further back. Mood Dude is not a block: the dude himself stands there,
 hopping and changing mood.
 
+As on eiilo.com, each game in `mainGames` is a link to its `website`, which
+opens in a new tab; under the pointer it glows and its name appears under it
+with an arrow. The ones at the back are not links.
+
 Each game is also an item in the RSS feed at `/rss.xml`, and the page is in
 the sitemap at `/sitemap-index.xml`; both are rebuilt on every push.
 
