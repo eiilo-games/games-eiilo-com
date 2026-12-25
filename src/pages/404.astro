@@ -1,12 +1,14 @@
 ---
 import Base from "../layouts/Base.astro";
+import Link from "../components/ui/Link.astro";
+import Text from "../components/ui/Text.astro";
 ---
 
 <Base title="Page not found" description="Page not found." noindex>
   <header class="page-head">
-    <div class="wrap"><h1>Page not found</h1></div>
+    <div class="wrap"><Text variant="h1">Page not found</Text></div>
   </header>
   <div class="wrap column prose">
-    <p>There is nothing at this address. Go to the <a href="/">list of games</a>.</p>
+    <Text>There is nothing at this address. Go to the <Link href="/">list of games</Link>.</Text>
   </div>
 </Base>

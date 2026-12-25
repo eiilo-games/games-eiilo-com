@@ -10,6 +10,12 @@ It is a static site built with [Astro](https://astro.build). `npm run build`
 writes plain files to `dist/`, and a GitHub Actions workflow publishes them
 to GitHub Pages.
 
+The links, headings, cards, icons and the menu are
+[empty-tortilla](https://empty-tortilla.com/) components, written with the
+files in `src/components/ui/`. How they work, and what is not one and why, is
+in the `eiilo-com` README under "Components". This site's icons are in
+`src/data/icons.ts`.
+
 ## Run it
 
 ```sh
@@ -64,6 +70,10 @@ Check that the game is live first:
 `"resultCount":1` once it is. If its name on the App Store is not its name
 here, say so in its `summary`, as Mood Dude does.
 
+The picture that a shared link shows (`public/og.png`) has the headline, with
+its counts, in it. After adding a game or an App Store address, build the site
+and run `node scripts/share-cards.mjs` in `eiilo-com`.
+
 ## Files
 
 ```
@@ -76,14 +86,20 @@ src/assets/logo.svg     the eiilo games logo, drawn in 3D in the hero
 src/assets/logo-eiilo.svg  the eiilo logo in the top bar, which leads to eiilo.com
 src/styles/global.css   the stylesheet
 src/scripts/motion.js   pointer-following, card tilt, reveal on scroll
-src/components/         logo, 3D logo, drifting products
-public/                 copied as is: CNAME, robots.txt, favicon
+src/scripts/components.js  loads the components (before-components.js runs first)
+src/data/icons.ts       the icons, with the stores' marks
+src/components/         3D logo, drifting products
+src/components/ui/      the empty-tortilla components
+public/                 copied as is: CNAME, robots.txt, favicon, the share picture
+scripts/lastmod.mjs     the dates in the sitemap, from the Git history
 ```
 
-Animations stop for visitors whose system asks for reduced motion; see the
-`eiilo-com` README.
+Animations stop for visitors whose system asks for reduced motion, and with
+the pause button in the hero; see the `eiilo-com` README.
 
-`global.css`, `motion.js`, `Logo3D.astro`, `Cubes.astro` and
+`global.css`, `motion.js`, `components.js`, `before-components.js`, `svg.ts`,
+`schema.ts`, `src/components/ui/`, `Logo3D.astro`, `Cubes.astro`,
+`JsonLd.astro`, `PauseButton.astro`, `scripts/lastmod.mjs` and
 `src/assets/floaters/` are copies of the ones in `eiilo-com`. When the look of
 eiilo.com changes, copy them again.
 
